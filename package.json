@@ -18,7 +18,7 @@
     "@csstools/postcss-global-data": "^4.0.0",
     "@nuxt/eslint": "^1.16.0",
     "@nuxt/test-utils": "^4.2.0",
-    "@playwright/test": "^1.64.1",
+    "@playwright/test": "^1.65.1",
     "@types/node": "^26.6.6",
     "@vite-pwa/assets-generator": "^1.0.2",
     "@vite-pwa/nuxt": "^1.1.1",
