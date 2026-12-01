@@ -22,7 +22,7 @@
     "@types/node": "^26.6.6",
     "@vite-pwa/assets-generator": "^1.0.2",
     "@vite-pwa/nuxt": "^1.1.1",
-    "@vitest/coverage-istanbul": "^5.0.5",
+    "@vitest/coverage-istanbul": "^5.1.2",
     "@vitest/eslint-plugin": "^1.6.28",
     "@vue/test-utils": "^2.5.1",
     "eslint": "^10.13.0",
